@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>KitaabGhar - PDF and comic reader</title>
+<meta name="description" content="Free PDF and comic book reader with page turn, bookshelf, bookmarks and search. Your files stay on your device.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="KitaabGhar">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="lib" class="view on">
+ <header class="glass"><button class="ib" id="exit" aria-label="Back">&#8249;</button><span class="hdt">Library</span><button class="ib" id="libset" aria-label="Settings">&#9881;</button></header>
+ <div id="scroll">
+  <section class="hero"><h1>KitaabGhar</h1><p class="tag">Read PDFs and comics with a real page turn.</p><p class="sub">Your books stay on this device and open offline.</p></section>
+  <div id="cont"></div>
+  <div id="stats"></div>
+  <div id="colls" class="chips"></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search your books"><select id="sort" aria-label="Sort"><option value="recent">Recent</option><option value="name">Name</option><option value="added">Added</option></select></div>
+  <main id="shelf"></main>
+  <div id="empty" class="empty"><div class="bk">&#128214;</div><h2>Your shelf is empty</h2><p>Tap <b>Add books</b> and pick a PDF, CBZ or ZIP of images from Files. Nothing is uploaded.</p></div>
+  <footer>Prepared and designed by <a href="https://crackexam.co.in" target="_blank" rel="noopener">Crackexam.co.in Team</a></footer>
+ </div>
+ <label class="fab glass" for="file">+ Add books</label><input id="file" type="file" accept=".pdf,.cbz,.zip,application/pdf" multiple hidden>
+</div>
+<div id="rd" class="view">
+ <div id="stage"></div><div id="dim"></div>
+ <div class="bar top glass" id="tb"><button class="ib" id="back" aria-label="Back to shelf">&#8249;</button><div id="ttl"></div><button class="ib" id="bToc" aria-label="Contents">&#9776;</button><button class="ib" id="bSr" aria-label="Search">&#9906;</button><button class="ib" id="bTts" aria-label="Read aloud" style="display:none">&#128266;</button><button class="ib" id="bBm" aria-label="Bookmark">&#9734;</button><button class="ib" id="bSet" aria-label="Settings">&#9881;</button></div>
+ <div class="bar bot glass" id="bb"><span id="pn">1</span><input id="sl" type="range" min="1" max="1" value="1"><span id="pt">1</span></div>
+ <div id="load"><div class="sp"></div><span id="lt">Opening...</span></div>
+</div>
+<div id="sheetbg"></div><div id="sheet"></div><div id="toast"></div>
+<script src="lib/pdf.min.js"></script><script src="lib/jszip.min.js"></script><script src="lib/page-flip.js"></script><script src="app.js"></script>
+</body></html>
